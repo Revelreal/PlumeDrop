@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PlumeDrop.Core/PlumeDrop.Core.csproj" />
+  <Project Path="PlumeDrop.Desktop/PlumeDrop.Desktop.csproj" />
+</Solution>
